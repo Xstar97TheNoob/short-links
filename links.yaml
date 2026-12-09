@@ -43,6 +43,9 @@ redirects:
         dest: https://www.instagram.com/xstar97thenoob
         code: 308
   - web:
+      - src: /whatnot
+        dest: https://www.whatnot.com/invite/xstar97
+        code: 308
       - src: /gh
         dest: https://github.com/xstar97
         code: 308
